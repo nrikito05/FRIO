@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Examen UF414 - BLOQUE 2</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+h1 { color: #333; }
+.question { background: #fff; padding: 15px; margin-bottom: 10px; border-radius: 5px; }
+.options { margin-top: 5px; }
+button { padding: 10px 15px; margin-top: 20px; font-size: 16px; }
+.correct { color: green; font-weight: bold; }
+.explanation { display: none; margin-top: 5px; background: #e8f5e9; padding: 5px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div style="text-align:center; margin:20px;">
+    <button onclick="window.location.href='index.html'" 
+            style="padding:10px 20px; font-size:16px; border-radius:5px; cursor:pointer;">
+        ⬅ Volver al índice
+    </button>
+</div>
+
+<h1>Examen UF414 - BLOQUE 2</h1>
+
+<form id="examForm">
+
+<!-- Pregunta 1 -->
+<div class="question" id="q1">
+<p><strong>PREGUNTA 1:</strong> Justo después de hacer vacío, observamos que la presión sube lentamente hasta 0 bar. Procedemos a:</p>
+<div class="options">
+<label><input type="radio" name="q1" value="A"> A) Cargar gas directamente</label><br>
+<label><input type="radio" name="q1" value="B"> B) Repetir el vacío porque hay humedad o fuga</label><br>
+<label><input type="radio" name="q1" value="C"> C) Parar el equipo y dejarlo así</label><br>
+<label><input type="radio" name="q1" value="D"> D) Añadir aceite al circuito</label>
+</div>
+<div class="explanation" id="exp1">✅ Correcta: B<br>📌 Explicación: Si el vacío “rebota”, hay humedad o entrada de aire → se repite el vacío hasta estabilidad.</div>
+</div>
+
+<!-- Pregunta 2 -->
+<div class="question" id="q2">
+<p><strong>PREGUNTA 2:</strong> Si giramos el tornillo de la válvula de expansión termostática, ¿qué modificamos?</p>
+<div class="options">
+<label><input type="radio" name="q2" value="A"> A) El recalentamiento</label><br>
+<label><input type="radio" name="q2" value="B"> B) El subenfriamiento</label><br>
+<label><input type="radio" name="q2" value="C"> C) La presión de condensación</label><br>
+<label><input type="radio" name="q2" value="D"> D) El aceite del compresor</label>
+</div>
+<div class="explanation" id="exp2">✅ Correcta: A<br>📌 Explicación: La válvula de expansión solo regula el recalentamiento, nunca la presión.</div>
+</div>
+
+<!-- Pregunta 3 -->
+<div class="question" id="q3">
+<p><strong>PREGUNTA 3:</strong> Si instalamos un solo presostato para alta, la pregunta es: “¿A qué presión parará y a qué presión rearma?”</p>
+<div class="options">
+<label><input type="radio" name="q3" value="A"> A) Lo que marque el evaporador</label><br>
+<label><input type="radio" name="q3" value="B"> B) Según la regulación HP y el diferencial</label><br>
+<label><input type="radio" name="q3" value="C"> C) Según el visor</label><br>
+<label><input type="radio" name="q3" value="D"> D) A la misma presión siempre</label>
+</div>
+<div class="explanation" id="exp3">✅ Correcta: B<br>📌 Explicación: El HP actúa con P_stop y P_reset = P_stop − diferencial.</div>
+</div>
+
+<!-- Pregunta 4 -->
+<div class="question" id="q4">
+<p><strong>PREGUNTA 4:</strong> Si la temperatura del bulbo de la VET baja, entonces:</p>
+<div class="options">
+<label><input type="radio" name="q4" value="A"> A) La válvula se cierra</label><br>
+<label><input type="radio" name="q4" value="B"> B) La válvula se abre</label><br>
+<label><input type="radio" name="q4" value="C"> C) Aumenta el recalentamiento</label><br>
+<label><input type="radio" name="q4" value="D"> D) Sube la presión de alta</label>
+</div>
+<div class="explanation" id="exp4">✅ Correcta: A<br>📌 Explicación: Bulbo más frío = menos presión en el bulbo = la VET cierra → entra menos líquido.</div>
+</div>
+
+<!-- Pregunta 5 -->
+<div class="question" id="q5">
+<p><strong>PREGUNTA 5:</strong> Para cargar unos gramos por alta en un equipo en marcha, debemos:</p>
+<div class="options">
+<label><input type="radio" name="q5" value="A"> A) Cargar por baja siempre</label><br>
+<label><input type="radio" name="q5" value="B"> B) Cargar lentamente por alta para no golpear el compresor</label><br>
+<label><input type="radio" name="q5" value="C"> C) Parar el sistema</label><br>
+<label><input type="radio" name="q5" value="D"> D) Cargar por la botella en líquido sin control</label>
+</div>
+<div class="explanation" id="exp5">✅ Correcta: B<br>📌 Explicación: Por alta se puede cargar solo despacio, en pequeñas cantidades y en equipos funcionando.</div>
+</div>
+
+<!-- Pregunta 6 -->
+<div class="question" id="q6">
+<p><strong>PREGUNTA 6:</strong> El relé térmico (térmico motor) protege:</p>
+<div class="options">
+<label><input type="radio" name="q6" value="A"> A) Al gas refrigerante</label><br>
+<label><input type="radio" name="q6" value="B"> B) A las visitas inesperadas</label><br>
+<label><input type="radio" name="q6" value="C"> C) Al motor del compresor frente a sobreintensidad</label><br>
+<label><input type="radio" name="q6" value="D"> D) A la válvula de expansión</label>
+</div>
+<div class="explanation" id="exp6">✅ Correcta: C</div>
+</div>
+
+<!-- Pregunta 7 -->
+<div class="question" id="q7">
+<p><strong>PREGUNTA 7:</strong> ¿Para qué usamos nitrógeno seco en una instalación frigorífica?</p>
+<div class="options">
+<label><input type="radio" name="q7" value="A"> A) Para aumentar la presión de trabajo</label><br>
+<label><input type="radio" name="q7" value="B"> B) Para evitar humedad y barrer impurezas</label><br>
+<label><input type="radio" name="q7" value="C"> C) Para enfriar el compresor</label><br>
+<label><input type="radio" name="q7" value="D"> D) Para cargar gas más rápido</label>
+</div>
+<div class="explanation" id="exp7">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 8 -->
+<div class="question" id="q8">
+<p><strong>PREGUNTA 8:</strong> Un refrigerante B2 según EN 378 significa:</p>
+<div class="options">
+<label><input type="radio" name="q8" value="A"> A) No tóxico y no inflamable</label><br>
+<label><input type="radio" name="q8" value="B"> B) Tóxico y baja inflamabilidad</label><br>
+<label><input type="radio" name="q8" value="C"> C) Altamente explosivo</label><br>
+<label><input type="radio" name="q8" value="D"> D) Solo para uso doméstico</label>
+</div>
+<div class="explanation" id="exp8">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 9 -->
+<div class="question" id="q9">
+<p><strong>PREGUNTA 9:</strong> Antes de cargar gas, debemos:</p>
+<div class="options">
+<label><input type="radio" name="q9" value="A"> A) Pasar factura al cliente</label><br>
+<label><input type="radio" name="q9" value="B"> B) Hacer vacío y comprobación</label><br>
+<label><input type="radio" name="q9" value="C"> C) Abrir presiones sin manómetros</label><br>
+<label><input type="radio" name="q9" value="D"> D) Cargar sin báscula</label>
+</div>
+<div class="explanation" id="exp9">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 10 -->
+<div class="question" id="q10">
+<p><strong>PREGUNTA 10:</strong> El aumento del recalentamiento provoca:</p>
+<div class="options">
+<label><input type="radio" name="q10" value="A"> A) Mayor entrada de líquido en el compresor</label><br>
+<label><input type="radio" name="q10" value="B"> B) Menor caudal de refrigerante y menor rendimiento</label><br>
+<label><input type="radio" name="q10" value="C"> C) Baja la descarga</label><br>
+<label><input type="radio" name="q10" value="D"> D) Más subenfriamiento</label>
+</div>
+<div class="explanation" id="exp10">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 11 -->
+<div class="question" id="q11">
+<p><strong>PREGUNTA 11:</strong> Cuando recuperamos refrigerante con recuperadora, en la salida debemos conectar:</p>
+<div class="options">
+<label><input type="radio" name="q11" value="A"> A) Directo a la atmósfera</label><br>
+<label><input type="radio" name="q11" value="B"> B) A la botella de recuperación</label><br>
+<label><input type="radio" name="q11" value="C"> C) Al evaporador</label><br>
+<label><input type="radio" name="q11" value="D"> D) A la línea de aspiración</label>
+</div>
+<div class="explanation" id="exp11">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 12 -->
+<div class="question" id="q12">
+<p><strong>PREGUNTA 12:</strong> En una instalación con amoniaco (R717), el material adecuado de tuberías es:</p>
+<div class="options">
+<label><input type="radio" name="q12" value="A"> A) Cobre</label><br>
+<label><input type="radio" name="q12" value="B"> B) Acero</label><br>
+<label><input type="radio" name="q12" value="C"> C) PVC</label><br>
+<label><input type="radio" name="q12" value="D"> D) Aluminio</label>
+</div>
+<div class="explanation" id="exp12">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 13 -->
+<div class="question" id="q13">
+<p><strong>PREGUNTA 13:</strong> Si un visor de líquido está amarillo, indica:</p>
+<div class="options">
+<label><input type="radio" name="q13" value="A"> A) Instalación seca</label><br>
+<label><input type="radio" name="q13" value="B"> B) Humedad en el circuito</label><br>
+<label><input type="radio" name="q13" value="C"> C) Botella llena</label><br>
+<label><input type="radio" name="q13" value="D"> D) Falta de aceite</label>
+</div>
+<div class="explanation" id="exp13">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 14 -->
+<div class="question" id="q14">
+<p><strong>PREGUNTA 14:</strong> El deslizamiento (glide) en mezclas zeotrópicas significa:</p>
+<div class="options">
+<label><input type="radio" name="q14" value="A"> A) Cambio de presión por el aceite</label><br>
+<label><input type="radio" name="q14" value="B"> B) Diferencia entre T_burbuja y T_rocío</label><br>
+<label><input type="radio" name="q14" value="C"> C) Que no hay recalentamiento</label><br>
+<label><input type="radio" name="q14" value="D"> D) Que el gas siempre está sobrecalentado</label>
+</div>
+<div class="explanation" id="exp14">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 15 -->
+<div class="question" id="q15">
+<p><strong>PREGUNTA 15:</strong> Si cargamos R-404A o similar, debemos:</p>
+<div class="options">
+<label><input type="radio" name="q15" value="A"> A) Cargar en gas</label><br>
+<label><input type="radio" name="q15" value="B"> B) Cargar en líquido</label><br>
+<label><input type="radio" name="q15" value="C"> C) Cargar en vacío abierto</label><br>
+<label><input type="radio" name="q15" value="D"> D) Mezclar con otro refrigerante</label>
+</div>
+<div class="explanation" id="exp15">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 16 -->
+<div class="question" id="q16">
+<p><strong>PREGUNTA 16:</strong> El ejercicio UF-414 será:</p>
+<div class="options">
+<label><input type="radio" name="q16" value="A"> A) Dibujar un esquema frigorífico y explicar funciones</label><br>
+<label><input type="radio" name="q16" value="B"> B) Memorizar fórmulas</label><br>
+<label><input type="radio" name="q16" value="C"> C) Escribir una redacción</label><br>
+<label><input type="radio" name="q16" value="D"> D) Entregar solo teoría</label>
+</div>
+<div class="explanation" id="exp16">✅ Correcta: A</div>
+</div>
+
+<button type="button" onclick="checkAnswers()">Corregir examen</button>
+
+</form>
+
+<p id="score"></p>
+
+<script>
+const answers = {
+  q1:'B', q2:'A', q3:'B', q4:'A', q5:'B', q6:'C', q7:'B', q8:'B',
+  q9:'B', q10:'B', q11:'B', q12:'B', q13:'B', q14:'B', q15:'B', q16:'A'
+};
+
+function checkAnswers() {
+  let score = 0;
+  for (let q in answers) {
+    const selected = document.querySelector('input[name="'+q+'"]:checked');
+    const expDiv = document.getElementById('exp'+q.substring(1));
+    
+    if (selected) {
+      if (selected.value === answers[q]) {
+        score++;
+        expDiv.style.background = '#e8f5e9'; // verde si correcto
+      } else {
+        expDiv.style.background = '#ffebee'; // rojo si incorrecto
+      }
+    } else {
+      expDiv.style.background = '#ffebee'; // rojo si no responde
+    }
+    expDiv.style.display = 'block';
+  }
+  document.getElementById('score').innerHTML = '<strong>Puntuación:</strong> ' + score + ' / ' + Object.keys(answers).length;
+}
+
+</script>
+
+</body>
+</html>

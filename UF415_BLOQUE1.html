@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Examen UF415 - BLOQUE 3</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+h1 { color: #333; }
+.question { background: #fff; padding: 15px; margin-bottom: 10px; border-radius: 5px; }
+.options { margin-top: 5px; }
+button { padding: 10px 15px; margin-top: 20px; font-size: 16px; }
+.correct { color: green; font-weight: bold; }
+.explanation { display: none; margin-top: 5px; background: #e8f5e9; padding: 5px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div style="text-align:center; margin:20px;">
+    <button onclick="window.location.href='index.html'" 
+            style="padding:10px 20px; font-size:16px; border-radius:5px; cursor:pointer;">
+        ⬅ Volver al índice
+    </button>
+</div>
+
+
+<h1>Examen UF415 - BLOQUE 3</h1>
+
+<form id="examForm">
+
+<!-- Pregunta 1 -->
+<div class="question" id="q1">
+<p><strong>PREGUNTA 1:</strong> ¿A qué grupo pertenecen los refrigerantes catalogados como L2 en el RSIF / EN-378?</p>
+<div class="options">
+<label><input type="radio" name="q1" value="A"> A) No tóxicos y no inflamables</label><br>
+<label><input type="radio" name="q1" value="B"> B) Tóxicos y/o ligeramente inflamables</label><br>
+<label><input type="radio" name="q1" value="C"> C) Explosivos de clase A4</label><br>
+<label><input type="radio" name="q1" value="D"> D) Solo para uso doméstico</label>
+</div>
+<div class="explanation" id="exp1">✅ Correcta: B<br>📌 Explicación: El grupo L2 → equivalente a B2 o A2L, implica toxicidad y/o inflamabilidad baja, por eso tienen restricciones.</div>
+</div>
+
+<!-- Pregunta 2 -->
+<div class="question" id="q2">
+<p><strong>PREGUNTA 2:</strong> Los refrigerantes no tóxicos y con baja inflamabilidad se clasifican como:</p>
+<div class="options">
+<label><input type="radio" name="q2" value="A"> A) A2L</label><br>
+<label><input type="radio" name="q2" value="B"> B) B3</label><br>
+<label><input type="radio" name="q2" value="C"> C) L3</label><br>
+<label><input type="radio" name="q2" value="D"> D) B2</label>
+</div>
+<div class="explanation" id="exp2">✅ Correcta: A<br>📌 Explicación: A = no tóxico, 2L = inflamabilidad baja → es la clasificación típica de muchos gases actuales F-Gas.</div>
+</div>
+
+<!-- Pregunta 3 -->
+<div class="question" id="q3">
+<p><strong>PREGUNTA 3:</strong> ¿Qué elemento del circuito frigorífico protege al compresor de la aspiración de refrigerante líquido?</p>
+<div class="options">
+<label><input type="radio" name="q3" value="A"> A) Condensador</label><br>
+<label><input type="radio" name="q3" value="B"> B) Válvula de expansión</label><br>
+<label><input type="radio" name="q3" value="C"> C) Separador de aspiración / Separador de líquido</label><br>
+<label><input type="radio" name="q3" value="D"> D) Presostato de alta</label>
+</div>
+<div class="explanation" id="exp3">✅ Correcta: C<br>📌 Explicación: Su función es evitar el “golpe de líquido”. Al compresor solo debe llegar gas sobrecalentado.</div>
+</div>
+
+<!-- Pregunta 4 -->
+<div class="question" id="q4">
+<p><strong>PREGUNTA 4:</strong> ¿Qué parámetro controla la válvula de expansión termostática (VET)?</p>
+<div class="options">
+<label><input type="radio" name="q4" value="A"> A) Subenfriamiento</label><br>
+<label><input type="radio" name="q4" value="B"> B) Presión de alta</label><br>
+<label><input type="radio" name="q4" value="C"> C) Recalentamiento</label><br>
+<label><input type="radio" name="q4" value="D"> D) Aceite del compresor</label>
+</div>
+<div class="explanation" id="exp4">✅ Correcta: C<br>📌 Explicación: Una VET solo regula recalentamiento del evaporador (sobrecalentamiento del gas a la salida).</div>
+</div>
+
+<!-- Pregunta 5 -->
+<div class="question" id="q5">
+<p><strong>PREGUNTA 5:</strong> ¿En qué elemento del circuito se produce el subenfriamiento?</p>
+<div class="options">
+<label><input type="radio" name="q5" value="A"> A) Compresor</label><br>
+<label><input type="radio" name="q5" value="B"> B) Condensador</label><br>
+<label><input type="radio" name="q5" value="C"> C) Evaporador</label><br>
+<label><input type="radio" name="q5" value="D"> D) Línea de aspiración</label>
+</div>
+<div class="explanation" id="exp5">✅ Correcta: B<br>📌 Explicación: El subenfriamiento se da cuando el líquido se enfría por debajo de su temperatura de condensación, y esto ocurre a la salida del condensador.</div>
+</div>
+
+<!-- Pregunta 6 -->
+<div class="question" id="q6">
+<p><strong>PREGUNTA 6:</strong> Los refrigerantes serie 500 (R-5xx) suelen ser:</p>
+<div class="options">
+<label><input type="radio" name="q6" value="A"> A) Mezclas zeotrópicas</label><br>
+<label><input type="radio" name="q6" value="B"> B) Mezclas azeotrópicas</label><br>
+<label><input type="radio" name="q6" value="C"> C) Refrigerantes naturales</label><br>
+<label><input type="radio" name="q6" value="D"> D) Hidrocarburos</label>
+</div>
+<div class="explanation" id="exp6">✅ Correcta: B<br>📌 Explicación: La serie 500 identifica mezclas azeotrópicas, es decir sin deslizamiento (glide ≈ 0).</div>
+</div>
+
+<!-- Pregunta 7 -->
+<div class="question" id="q7">
+<p><strong>PREGUNTA 7:</strong> ¿Cuál de los siguientes NO debe cargarse en fase gaseosa?</p>
+<div class="options">
+<label><input type="radio" name="q7" value="A"> A) R-600a</label><br>
+<label><input type="radio" name="q7" value="B"> B) R-290</label><br>
+<label><input type="radio" name="q7" value="C"> C) R-134a</label><br>
+<label><input type="radio" name="q7" value="D"> D) R-410A</label>
+</div>
+<div class="explanation" id="exp7">✅ Correcta: D<br>📌 Explicación: Las mezclas zeotrópicas o cuasi-azeotrópicas (como R-410A, R-404A, etc.) siempre se cargan en líquido para no alterar su composición.</div>
+</div>
+
+<!-- Pregunta 8 -->
+<div class="question" id="q8">
+<p><strong>PREGUNTA 8:</strong> ¿Por qué el R-717 (amoníaco) no se emplea en instalaciones domésticas?</p>
+<div class="options">
+<label><input type="radio" name="q8" value="A"> A) Es muy caro</label><br>
+<label><input type="radio" name="q8" value="B"> B) Tiene ODP alto</label><br>
+<label><input type="radio" name="q8" value="C"> C) Es tóxico y corrosivo</label><br>
+<label><input type="radio" name="q8" value="D"> D) No funciona en evaporadores pequeños</label>
+</div>
+<div class="explanation" id="exp8">✅ Correcta: C<br>📌 Explicación: El amoníaco es tóxico, irritante y corrosiona cobre, por eso se usa en industria, no en vivienda.</div>
+</div>
+
+<!-- Pregunta 9 -->
+<div class="question" id="q9">
+<p><strong>PREGUNTA 9:</strong> Los refrigerantes HFC se identifican con la nomenclatura:</p>
+<div class="options">
+<label><input type="radio" name="q9" value="A"> A) HC</label><br>
+<label><input type="radio" name="q9" value="B"> B) HFO</label><br>
+<label><input type="radio" name="q9" value="C"> C) HFC</label><br>
+<label><input type="radio" name="q9" value="D"> D) HFV</label>
+</div>
+<div class="explanation" id="exp9">✅ Correcta: C<br>📌 Explicación: Es la familia de HidroFluoroCarbonados (HFC) → R-134a, R-404A, etc.</div>
+</div>
+
+<!-- Pregunta 10 -->
+<div class="question" id="q10">
+<p><strong>PREGUNTA 10:</strong> ¿Qué parámetro mide el PCA / GWP de un refrigerante?</p>
+<div class="options">
+<label><input type="radio" name="q10" value="A"> A) ODP u Ozonización</label><br>
+<label><input type="radio" name="q10" value="B"> B) Potencial de efecto invernadero</label><br>
+<label><input type="radio" name="q10" value="C"> C) Presión crítica absoluta</label><br>
+<label><input type="radio" name="q10" value="D"> D) Nivel de aceite en descarga</label>
+</div>
+<div class="explanation" id="exp10">✅ Correcta: B<br>📌 Explicación: PCA = Potencial de Calentamiento Atmosférico, indica cuánto contribuye al efecto invernadero comparado con el CO₂.</div>
+</div>
+
+<button type="button" onclick="checkAnswers()">Corregir examen</button>
+
+</form>
+
+<p id="score"></p>
+
+<script>
+const answers = {
+  q1:'B', q2:'A', q3:'C', q4:'C', q5:'B', q6:'B', q7:'D', q8:'C', q9:'C', q10:'B'
+};
+
+function checkAnswers() {
+  let score = 0;
+  for (let q in answers) {
+    const selected = document.querySelector('input[name="'+q+'"]:checked');
+    const expDiv = document.getElementById('exp'+q.substring(1));
+    
+    if (selected) {
+      if (selected.value === answers[q]) {
+        score++;
+        expDiv.style.background = '#e8f5e9'; // verde si correcto
+      } else {
+        expDiv.style.background = '#ffebee'; // rojo si incorrecto
+      }
+    } else {
+      expDiv.style.background = '#ffebee'; // rojo si no responde
+    }
+    expDiv.style.display = 'block';
+  }
+  document.getElementById('score').innerHTML = '<strong>Puntuación:</strong> ' + score + ' / ' + Object.keys(answers).length;
+}
+
+</script>
+
+</body>
+</html>

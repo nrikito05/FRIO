@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Examen UF413 - BLOQUE 1</title>
+<style>
+body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+h1 { color: #333; }
+.question { background: #fff; padding: 15px; margin-bottom: 10px; border-radius: 5px; }
+.options { margin-top: 5px; }
+button { padding: 10px 15px; margin-top: 20px; font-size: 16px; }
+.correct { color: green; font-weight: bold; }
+.explanation { display: none; margin-top: 5px; background: #e8f5e9; padding: 5px; border-radius: 3px; }
+</style>
+</head>
+<body>
+<div style="text-align:center; margin:20px;">
+    <button onclick="window.location.href='index.html'" 
+            style="padding:10px 20px; font-size:16px; border-radius:5px; cursor:pointer;">
+        ⬅ Volver al índice
+    </button>
+</div>
+
+<h1>Examen UF413 - BLOQUE 1</h1>
+
+<form id="examForm">
+
+<!-- Pregunta 1 -->
+<div class="question" id="q1">
+<p><strong>PREGUNTA 1:</strong> Un evaporador de convección natural o estático se caracteriza por:</p>
+<div class="options">
+<label><input type="radio" name="q1" value="A"> A) Llevar ventiladores para mover el aire</label><br>
+<label><input type="radio" name="q1" value="B"> B) No usar ventiladores; el aire circula por diferencia de densidades</label><br>
+<label><input type="radio" name="q1" value="C"> C) Usar solo en cámaras de congelación</label><br>
+<label><input type="radio" name="q1" value="D"> D) Tener separador de aceite incorporado</label>
+</div>
+<div class="explanation" id="exp1">✅ Correcta: B<br>📌 Explicación: En un evaporador estático el aire frío baja y el caliente sube de forma natural. No hay ventilación forzada.</div>
+</div>
+
+<!-- Pregunta 2 -->
+<div class="question" id="q2">
+<p><strong>PREGUNTA 2:</strong> Las tuberías conectadas a un separador de aceite son:</p>
+<div class="options">
+<label><input type="radio" name="q2" value="A"> A) Descarga y líquido</label><br>
+<label><input type="radio" name="q2" value="B"> B) Aspiración y retorno de aceite</label><br>
+<label><input type="radio" name="q2" value="C"> C) Aspiración y descarga</label><br>
+<label><input type="radio" name="q2" value="D"> D) Gas caliente y líquido</label>
+</div>
+<div class="explanation" id="exp2">✅ Correcta: B<br>📌 Explicación: El aceite se separa en la descarga y regresa al cárter por una tubería de retorno a baja presión.</div>
+</div>
+
+<!-- Pregunta 3 -->
+<div class="question" id="q3">
+<p><strong>PREGUNTA 3:</strong> La válvula de seguridad en un sistema frigorífico se instala en:</p>
+<div class="options">
+<label><input type="radio" name="q3" value="A"> A) La aspiración</label><br>
+<label><input type="radio" name="q3" value="B"> B) La descarga o el depósito de líquido</label><br>
+<label><input type="radio" name="q3" value="C"> C) El evaporador</label><br>
+<label><input type="radio" name="q3" value="D"> D) El visor</label>
+</div>
+<div class="explanation" id="exp3">✅ Correcta: B<br>📌 Explicación: Se coloca donde la presión puede subir peligrosamente (normalmente en alta presión).</div>
+</div>
+
+<!-- Pregunta 4 -->
+<div class="question" id="q4">
+<p><strong>PREGUNTA 4:</strong> Dentro de un circuito frigorífico, las temperaturas más altas se encuentran en:</p>
+<div class="options">
+<label><input type="radio" name="q4" value="A"> A) Entrada del evaporador</label><br>
+<label><input type="radio" name="q4" value="B"> B) Salida del condensador</label><br>
+<label><input type="radio" name="q4" value="C"> C) Aspiración</label><br>
+<label><input type="radio" name="q4" value="D"> D) Entrada de la válvula de expansión</label>
+</div>
+<div class="explanation" id="exp4">✅ Correcta: B<br>📌 Explicación: El punto más caliente es la descarga del compresor y después la salida del condensador.</div>
+</div>
+
+<!-- Pregunta 5 -->
+<div class="question" id="q5">
+<p><strong>PREGUNTA 5:</strong> ¿Dónde hay refrigerante líquido a alta presión?</p>
+<div class="options">
+<label><input type="radio" name="q5" value="A"> A) En la aspiración</label><br>
+<label><input type="radio" name="q5" value="B"> B) A la salida del condensador</label><br>
+<label><input type="radio" name="q5" value="C"> C) En la salida del evaporador</label><br>
+<label><input type="radio" name="q5" value="D"> D) En la descarga del compresor</label>
+</div>
+<div class="explanation" id="exp5">✅ Correcta: B<br>📌 Explicación: Tras condensar, el refrigerante está en estado líquido y a alta presión.</div>
+</div>
+
+<!-- Pregunta 6 -->
+<div class="question" id="q6">
+<p><strong>PREGUNTA 6:</strong> Calor latente se define como:</p>
+<div class="options">
+<label><input type="radio" name="q6" value="A"> A) El calor que cambia la temperatura</label><br>
+<label><input type="radio" name="q6" value="B"> B) El calor que cambia el estado sin cambiar temperatura</label><br>
+<label><input type="radio" name="q6" value="C"> C) El calor del subenfriamiento</label><br>
+<label><input type="radio" name="q6" value="D"> D) El calor del compresor</label>
+</div>
+<div class="explanation" id="exp6">✅ Correcta: B<br>📌 Explicación: El calor latente produce cambio de estado (líquido ↔ gas) sin variar la temperatura.</div>
+</div>
+
+<!-- Pregunta 7 -->
+<div class="question" id="q7">
+<p><strong>PREGUNTA 7:</strong> ¿En qué elemento el refrigerante cede calor al exterior?</p>
+<div class="options">
+<label><input type="radio" name="q7" value="A"> A) Válvula de expansión</label><br>
+<label><input type="radio" name="q7" value="B"> B) Evaporador</label><br>
+<label><input type="radio" name="q7" value="C"> C) Condensador</label><br>
+<label><input type="radio" name="q7" value="D"> D) Compresor</label>
+</div>
+<div class="explanation" id="exp7">✅ Correcta: C</div>
+</div>
+
+<!-- Pregunta 8 -->
+<div class="question" id="q8">
+<p><strong>PREGUNTA 8:</strong> Si un vapor sale del evaporador a −10 °C y la tubería de aspiración está a −5 °C, el recalentamiento será:</p>
+<div class="options">
+<label><input type="radio" name="q8" value="A"> A) 0 °C</label><br>
+<label><input type="radio" name="q8" value="B"> B) 1 °C</label><br>
+<label><input type="radio" name="q8" value="C"> C) 5 °C</label><br>
+<label><input type="radio" name="q8" value="D"> D) −5 °C</label>
+</div>
+<div class="explanation" id="exp8">✅ Correcta: C<br>📌 Explicación: Recalentamiento = T_salida − T_evaporación = (−5) − (−10) = 5 K</div>
+</div>
+
+<!-- Pregunta 9 -->
+<div class="question" id="q9">
+<p><strong>PREGUNTA 9:</strong> ¿Qué presión nos indica un puente de manómetros analógico tradicional?</p>
+<div class="options">
+<label><input type="radio" name="q9" value="A"> A) Presión absoluta</label><br>
+<label><input type="radio" name="q9" value="B"> B) Presión relativa (manométrica)</label><br>
+<label><input type="radio" name="q9" value="C"> C) Presión barométrica</label><br>
+<label><input type="radio" name="q9" value="D"> D) Presión diferencial</label>
+</div>
+<div class="explanation" id="exp9">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 10 -->
+<div class="question" id="q10">
+<p><strong>PREGUNTA 10:</strong> La operación de vacío se realiza para:</p>
+<div class="options">
+<label><input type="radio" name="q10" value="A"> A) Enfriar el compresor</label><br>
+<label><input type="radio" name="q10" value="B"> B) Medir presiones</label><br>
+<label><input type="radio" name="q10" value="C"> C) Eliminar aire y humedad</label><br>
+<label><input type="radio" name="q10" value="D"> D) Subenfriar el líquido</label>
+</div>
+<div class="explanation" id="exp10">✅ Correcta: C</div>
+</div>
+
+<!-- Pregunta 11 -->
+<div class="question" id="q11">
+<p><strong>PREGUNTA 11:</strong> Para calcular el subenfriamiento, necesitamos:</p>
+<div class="options">
+<label><input type="radio" name="q11" value="A"> A) Presión y temperatura de aspiración</label><br>
+<label><input type="radio" name="q11" value="B"> B) Temperatura de líquido y temperatura de saturación en alta</label><br>
+<label><input type="radio" name="q11" value="C"> C) Presión de baja</label><br>
+<label><input type="radio" name="q11" value="D"> D) Título de vapor</label>
+</div>
+<div class="explanation" id="exp11">✅ Correcta: B<br>📌 Explicación: Subenfriamiento = T_saturación_alta − T_líquido</div>
+</div>
+
+<!-- Pregunta 12 -->
+<div class="question" id="q12">
+<p><strong>PREGUNTA 12:</strong> El estado del refrigerante a la salida del condensador será:</p>
+<div class="options">
+<label><input type="radio" name="q12" value="A"> A) Gas recalentado</label><br>
+<label><input type="radio" name="q12" value="B"> B) Mezcla húmeda</label><br>
+<label><input type="radio" name="q12" value="C"> C) Líquido a alta presión</label><br>
+<label><input type="radio" name="q12" value="D"> D) Gas a baja presión</label>
+</div>
+<div class="explanation" id="exp12">✅ Correcta: C</div>
+</div>
+
+<!-- Pregunta 13 -->
+<div class="question" id="q13">
+<p><strong>PREGUNTA 13:</strong> Las partes del lado de baja presión son:</p>
+<div class="options">
+<label><input type="radio" name="q13" value="A"> A) Condensador y válvula de expansión</label><br>
+<label><input type="radio" name="q13" value="B"> B) Evaporador y aspiración</label><br>
+<label><input type="radio" name="q13" value="C"> C) Compresor y condensador</label><br>
+<label><input type="radio" name="q13" value="D"> D) Descarga y línea de líquido</label>
+</div>
+<div class="explanation" id="exp13">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 14 -->
+<div class="question" id="q14">
+<p><strong>PREGUNTA 14:</strong> La relación de compresión es:</p>
+<div class="options">
+<label><input type="radio" name="q14" value="A"> A) Presión de descarga / presión de aspiración</label><br>
+<label><input type="radio" name="q14" value="B"> B) Temperatura de descarga / evaporación</label><br>
+<label><input type="radio" name="q14" value="C"> C) Gas / líquido</label><br>
+<label><input type="radio" name="q14" value="D"> D) Vacío + alta</label>
+</div>
+<div class="explanation" id="exp14">✅ Correcta: A</div>
+</div>
+
+<!-- Pregunta 15 -->
+<div class="question" id="q15">
+<p><strong>PREGUNTA 15:</strong> El parámetro que determina el recalentamiento es:</p>
+<div class="options">
+<label><input type="radio" name="q15" value="A"> A) Presión de descarga</label><br>
+<label><input type="radio" name="q15" value="B"> B) Temperatura de aspiración</label><br>
+<label><input type="radio" name="q15" value="C"> C) Título de vapor</label><br>
+<label><input type="radio" name="q15" value="D"> D) Subenfriamiento</label>
+</div>
+<div class="explanation" id="exp15">✅ Correcta: B</div>
+</div>
+
+<!-- Pregunta 16 -->
+<div class="question" id="q16">
+<p><strong>PREGUNTA 16:</strong> En un sistema con R-404A, el diagrama para obtener entalpías es:</p>
+<div class="options">
+<label><input type="radio" name="q16" value="A"> A) Psicrométrico</label><br>
+<label><input type="radio" name="q16" value="B"> B) Moeller/Mollier (P-h)</label><br>
+<label><input type="radio" name="q16" value="C"> C) Hertziano</label><br>
+<label><input type="radio" name="q16" value="D"> D) Log-T</label>
+</div>
+<div class="explanation" id="exp16">✅ Correcta: B</div>
+</div>
+
+<button type="button" onclick="checkAnswers()">Corregir examen</button>
+
+</form>
+
+<p id="score"></p>
+
+<script>
+const answers = {
+  q1:'B', q2:'B', q3:'B', q4:'B', q5:'B', q6:'B', q7:'C', q8:'C',
+  q9:'B', q10:'C', q11:'B', q12:'C', q13:'B', q14:'A', q15:'B', q16:'B'
+};
+
+function checkAnswers() {
+  let score = 0;
+  for (let q in answers) {
+    const selected = document.querySelector('input[name="'+q+'"]:checked');
+    const expDiv = document.getElementById('exp'+q.substring(1));
+    
+    if (selected) {
+      if (selected.value === answers[q]) {
+        score++;
+        expDiv.style.background = '#e8f5e9'; // verde si correcto
+      } else {
+        expDiv.style.background = '#ffebee'; // rojo si incorrecto
+      }
+    } else {
+      expDiv.style.background = '#ffebee'; // rojo si no responde
+    }
+    expDiv.style.display = 'block';
+  }
+  document.getElementById('score').innerHTML = '<strong>Puntuación:</strong> ' + score + ' / ' + Object.keys(answers).length;
+}
+
+</script>
+
+</body>
+</html>

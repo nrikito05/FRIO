@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+
+<title>Exámenes Frigorista - Selección de Bloque</title>
+
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 50px;
+    color: #333;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+button {
+    display: block;
+    width: 300px;
+    padding: 15px;
+    margin: 20px auto;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background-color: #2196F3;
+    color: white;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #1976D2;
+}
+</style>
+</head>
+<body>
+<div style="text-align:center; margin:20px;">
+    <button onclick="window.location.href='index.html'" 
+            style="padding:10px 20px; font-size:16px; border-radius:5px; cursor:pointer;">
+        ⬅ Volver al índice
+    </button>
+</div>
+
+
+<h1>Exámenes Frigorista</h1>
+<p>Selecciona el bloque que deseas realizar:</p>
+
+<div class="container">
+    <button onclick="openBlock('UF413_BLOQUE1.html')">UF413 - BLOQUE 1</button>
+    <button onclick="openBlock('UF414_BLOQUE1.html')">UF414 - BLOQUE 1</button>
+    <button onclick="openBlock('UF415_BLOQUE1.html')">UF415 - BLOQUE 1</button>
+    <button onclick="openBlock('BLOQUEPRACTICO.html')">BLOQUE PRÁCTICO</button>
+</div>
+
+<script>
+function openBlock(filename) {
+    window.open(filename, '_blank'); // abre en nueva pestaña
+}
+</script>
+
+</body>
+</html>
